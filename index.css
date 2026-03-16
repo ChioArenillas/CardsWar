@@ -4,6 +4,12 @@ html, body {
     background-image: url("fondo.jpg");
     height: 100vh;
 }
+#header{
+    margin: 5px;
+}
+#text{
+    margin: 5px;
+}
 
 body{
     display: flex;
